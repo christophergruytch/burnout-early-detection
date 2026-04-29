@@ -1,0 +1,12 @@
+burnout-early-detection/
+├── data/                          # .gitignore this folder or the big CSV
+│   └── student_lifestyle_100k.csv
+├── src/
+│   ├── preprocess.py              # Data loading + feature engineering
+│   ├── model.py                   # Define, train, save the MLP model
+│   └── utils.py                   # Helper functions (plots, etc.)
+├── app.py                         # Main Streamlit app (EDA + Training + Prediction)
+├── train.py                       # Script to train once and save model (run separately)
+├── requirements.txt
+├── .gitignore
+└── README.md
